@@ -70,7 +70,7 @@
   "dependencies": {
     "@huggingface/transformers": "^4.3.0",
     "@ngrok/ngrok": "^1.7.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "diff": "^9.0.0",
     "html-to-docx": "1.8.0",
     "html-to-vdom": "0.7.0",
@@ -102,14 +102,19 @@
     "xterm-addon-fit": "^0.8.0"
   },
   "overrides": {
-    "@modelcontextprotocol/sdk": "1.31.0",
+    "@modelcontextprotocol/sdk": "1.32.0",
     "adm-zip": "^0.6.1",
-    "fast-uri": "3.1.8",
-    "hono": "4.13.13",
+    "fast-uri": "3.1.9",
+    "hono": "4.13.28",
     "image-size": "2.0.4",
-    "ip-address": "10.7.3",
+    "ip-address": "10.7.4",
     "proxy-addr": "2.0.8",
-    "sharp": "0.35.5"
+    "sharp": "0.35.5",
+    "@hono/node-server": "^2.1.6",
+    "body-parser": "^2.4.0",
+    "qs": "^6.16.1",
+    "semver": "^7.8.6",
+    "zod": "^4.6.6"
   },
   "patchedDependencies": {
     "playwright-core@1.62.1": "patches/playwright-core@1.62.1.patch"
